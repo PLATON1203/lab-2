@@ -1,0 +1,12 @@
+plato@LAPTOP-5CK8B7UO MINGW64 ~/OneDrive/Рабочий стол/Platon (master)
+$ git diff
+diff --git a/README.md b/README.md
+index 3f38061..bf0c95c 100644
+--- a/README.md
++++ b/README.md
+@@ -1 +1,2 @@
+-12345678890
+\ No newline at end of file
++12345678890
++QWERTY
+\ No newline at end of file
